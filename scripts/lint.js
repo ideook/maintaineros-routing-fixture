@@ -1,0 +1,2 @@
+console.log("lint ok");
+

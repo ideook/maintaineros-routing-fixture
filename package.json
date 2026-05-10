@@ -1,0 +1,13 @@
+{
+  "name": "maintaineros-routing-fixture",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "lint": "node scripts/lint.js",
+    "test": "node --test"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+
